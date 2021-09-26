@@ -1,4 +1,4 @@
 Welcome to the BloxAdmin wiki!
 
 
-BloxAdmin : https://rblxbloxadmin.github.io/BloxAdmin/
+Commands : https://github.com/RBLXbloxadmin/BloxAdmin/wiki/Commands
