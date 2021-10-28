@@ -1,4 +1,4 @@
-How do I Install BloxAdmin Updates : 
+How do to install BloxAdmin Model Updates : 
 
 
 ------------------------------
