@@ -1,1 +1,0 @@
-BloxAdmin Version API | Request type : GET | Url :  https://bloxadmin.glitch.me
